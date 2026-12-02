@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.hkipoai.www/hk-ipo-mcp",
+  "title": "HK IPO AI",
+  "description": "Hong Kong IPO model scores, verdicts, allotment forecasts, grey-market outcomes, and backtests.",
+  "websiteUrl": "https://www.hkipoai.com",
+  "repository": {
+    "url": "https://github.com/seekerlife/hkipoai",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.hkipoai.com/hk-ipo-ai-logo-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "version": "1.0.2",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.hkipoai.com/mcp"
+    }
+  ]
+}
